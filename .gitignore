@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Generated large datasets & trained binaries (keep small demo samples & dir READMEs)
+datasets/raw/*.log
+datasets/raw/*.csv
+datasets/processed/*.csv
+models/*.joblib
+reports/*.html
+reports/*.json
+reports/*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

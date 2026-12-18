@@ -1,0 +1,53 @@
+# LogSentinel AI — Detection & Feature Configuration
+# NOTE: These thresholds are demonstration defaults for synthetic/lab log analysis,
+# NOT universal production security standards. Tune per host workload and baseline.
+
+feature_engineering:
+  window_minutes: 5
+
+ssh_rules:
+  # Brute-force: repeated failed auth attempts from a single IP within window
+  brute_force_failures_threshold: 8
+  # Repeated auth failures (lower severity early warning)
+  repeated_failures_threshold: 4
+  # Password spraying: distinct usernames targeted from a single IP
+  password_spray_unique_users_threshold: 5
+  # Suspicious username probing: invalid/non-existent user attempts
+  invalid_user_attempts_threshold: 4
+  # Abnormally high failure ratio when minimum attempts are met
+  high_failure_ratio_threshold: 0.75
+  high_failure_ratio_min_attempts: 6
+
+nginx_rules:
+  # Excessive HTTP requests per IP within window
+  excessive_requests_threshold: 60
+  # Elevated HTTP 4xx/5xx error ratio when minimum requests are met
+  elevated_error_ratio_threshold: 0.35
+  elevated_error_min_requests: 15
+  # Gateway failures (502, 503, 504 or upstream errors)
+  gateway_error_count_threshold: 3
+  # Slow response threshold in seconds
+  slow_response_seconds_threshold: 2.5
+
+system_rules:
+  # Service failure events within window
+  service_failure_threshold: 2
+  # Disk space warning events
+  disk_warning_threshold: 1
+  # Out-of-memory (OOM) events
+  oom_event_threshold: 1
+
+ml:
+  contamination: 0.12
+  n_estimators: 150
+  random_state: 42
+  anomaly_score_threshold: 0.0
+
+hybrid:
+  rule_weight: 0.6
+  ml_weight: 0.4
+  severity_thresholds:
+    critical: 80
+    high: 60
+    medium: 40
+    low: 20
