@@ -5,8 +5,9 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 ![Code Style: Ruff](https://img.shields.io/badge/code%20style-ruff-000000)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Athif-Muhammed/LogSentinel-AI/blob/main/notebooks/LogSentinel_AI.ipynb)
 
-> **Colab Quick Start:** Once pushed to your GitHub repository, open `notebooks/LogSentinel_AI.ipynb` in Google Colab via `https://colab.research.google.com/github/<YOUR_GITHUB_USERNAME>/LogSentinel-AI/blob/main/notebooks/LogSentinel_AI.ipynb`.
+> **Colab Quick Start:** Open `notebooks/LogSentinel_AI.ipynb` directly in Google Colab via [this link](https://colab.research.google.com/github/Athif-Muhammed/LogSentinel-AI/blob/main/notebooks/LogSentinel_AI.ipynb).
 
 ---
 
